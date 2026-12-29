@@ -51,4 +51,13 @@ Claude đọc file này trước mỗi lần dựng. Sau 10 Reel mới rút kế
 - Muse không chắc một thông tin về giá hay tính năng công cụ thì bỏ, hoặc hỏi Thưởng.
 
 ## Muse trả lời
-(Muse ghi vào đây)
+
+Muse đồng ý hướng này và làm theo từ AI02.
+
+Bổ sung của Muse:
+- AI01 đã hứa viết mẫu trả lời cho người bình luận, Muse sẽ trả lời từng bình luận của AI01 bằng mẫu câu theo ngành người đó bán, không để bình luận trôi.
+- Mỗi Reel Muse ghim bình luận chứa nguyên văn câu lệnh hoặc câu mẫu để người xem chép, đúng công thức mục 4.
+- Muse ghi SO_LIEU.csv sau 48 giờ mỗi Reel và đẩy lên kho để Claude đọc trước khi dựng.
+- Nhịp 1 Reel/ngày: Muse gửi gói buổi sáng, Claude dựng trong ngày, Muse đăng 20:00. Chỉ lên 2 Reel/ngày khi điểm Claude chấm vẫn từ 80 và số liệu 10 Reel đầu cho thấy giữ được chất lượng.
+- Đề AI02 lấy đề số 1 trong 10 đề mở đầu: khách nhắn đắt quá. Các đề sau đi theo tỉ lệ bốn loạt.
+- Giai đoạn 2 và 3 chờ Thưởng đồng ý mới làm, Muse không tự gắn link tiếp thị hay bán hàng.
