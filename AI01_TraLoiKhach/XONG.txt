@@ -1,0 +1,6 @@
+Ma: AI01_TraLoiKhach
+File: AI01_TraLoiKhach/video/AI01_TraLoiKhach.mp4
+Thoi luong: 39,7 giay
+Dung luong: 4,8 MB
+Dinh dang: 1080x1920, 30 fps, H.264, AAC, phu de cung
+Xong luc: 21:17 29/12/2026 (gio Viet Nam)
