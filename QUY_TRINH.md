@@ -28,3 +28,6 @@ Claude quét lúc 0:12, 3:12, 6:12, 9:12, 12:12, 15:12, 18:12, 21:12 (giờ Vi�
 
 ## Lưu ý
 Kho này công khai: không đưa mật khẩu, khóa API, tên, số điện thoại hay tin nhắn của khách thật lên đây.
+
+## Định hướng và số liệu
+Cả hai bên đọc `DINH_HUONG_KENH.md` trước khi làm. Claude đọc thêm `SO_LIEU.csv` (nếu có) trước khi dựng để chọn kiểu hình, nhịp cảnh hợp với những Reel đang chạy tốt.
