@@ -1,0 +1,4 @@
+Ma: AI02_KhachCheDat
+Thoi luong: 33,9 giay
+Dung luong: 4,4 MB
+File: video/AI02_KhachCheDat.mp4 (1080x1920, 30 fps, H.264)
