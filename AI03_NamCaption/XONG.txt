@@ -1,0 +1,4 @@
+Ma: AI03_NamCaption
+Thoi luong: 37,3 giay
+Dung luong: 5,0 MB (5042180 byte)
+Video: AI03_NamCaption/video/AI03_NamCaption.mp4, 1080x1920, 30 fps, H.264
