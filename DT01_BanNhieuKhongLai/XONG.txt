@@ -1,0 +1,4 @@
+Ma: DT01_BanNhieuKhongLai
+Thoi luong: 61,4 giay
+Dung luong: 15,3 MB (15315504 byte)
+Video: DT01_BanNhieuKhongLai/video/DT01_BanNhieuKhongLai.mp4, 1080x1920, 30 fps, H.264
