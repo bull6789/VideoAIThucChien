@@ -1,0 +1,3 @@
+Ma: DT02_PhiSan
+Thoi luong: 65,3 giay
+Dung luong: 9,0 MB
